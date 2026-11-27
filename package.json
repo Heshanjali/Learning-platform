@@ -1,0 +1,18 @@
+{
+  "name": "mern-learning-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MERN Stack Learning Platform - Modular Team Architecture",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"blue,green\" \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "seed:admin": "npm --prefix server run seed:admin",
+    "test:server": "npm --prefix server test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
